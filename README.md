@@ -1,8 +1,6 @@
 # 🎬 Netflix Clone
 
-Bu proje, TMDB API kullanılarak geliştirilmiş bir **Netflix klonudur**.  
-Kullanıcılar popüler filmleri keşfedebilir, film detaylarını inceleyebilir ve izleme listelerini yönetebilir.  
-Modern UI, akıcı animasyonlar ve gerçek zamanlı API entegrasyonu ile gerçek bir Netflix deneyimi hedeflenmiştir.
+Bu proje, TMDB API kullanılarak geliştirilmiş bir **Netflix klonudur**. Kullanıcılar popüler filmleri keşfedebilir, film detaylarını inceleyebilir ve izleme listelerini yönetebilir. Modern UI, akıcı animasyonlar ve gerçek zamanlı API entegrasyonu ile gerçek bir Netflix deneyimi hedeflenmiştir.
 
 ## 📽️ Preview
 ![EkranKayd2026-12-2913 47 10-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/208ba0a3-92b4-426d-adc7-ca5b4199dc44)
